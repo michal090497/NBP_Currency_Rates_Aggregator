@@ -1,0 +1,59 @@
+﻿@page "/TableB"
+@rendermode InteractiveServer
+@inject NBP_Currency_Rates_Aggregator.Services.NBPCurrencyTableService tableService
+@using NBP_Currency_Rates_Aggregator.Models.DBModels
+
+<PageTitle>Tabela B</PageTitle>
+
+<h1>Tabela B kursów walut NBP</h1>
+
+@if (dataToShow != null) {
+    <select @onchange="OnSelectionChanged">
+        <option value="" disabled selected>-- Please choose an option --</option>
+        @foreach (var item in availableDates)
+        {
+            <option value="@item">@item</option>
+        }
+    </select>
+    <table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Waluta</th>
+            <th>Kod</th>
+            <th>Kurs</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in dataToShow.rates)
+        {
+            <tr>
+                <td>@item.currency</td>
+                <td>@item.code</td>
+                <td>@item.mid</td>
+            </tr>
+        }
+    </tbody>
+</table>
+} else {
+    <p>Błąd pobierania danych</p>
+}
+
+
+@code {
+    private TableInfoWithTimestamp dataToShow;
+    private List<string> availableDates;
+    protected override async Task OnInitializedAsync()
+    {
+        dataToShow = await tableService.TryGetLatestTableBData();
+        availableDates = tableService.TryGetAvailableTableBDates();
+    }
+    private async void OnSelectionChanged(ChangeEventArgs e)
+    {
+        var selectedValue = e.Value?.ToString();
+
+        if (!string.IsNullOrEmpty(selectedValue))
+        {
+            dataToShow = tableService.TryGetTableBDataForSpecificDate(selectedValue);
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "S7vL8RkbnfoIMh61P74GfQyDkygnssWDlLwG3pDOwgK074AwLFUMMrogXmBKyxwzOrLHKPjImRmzZkduP4OaJA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\micha\\.nuget\\packages\\litedb\\5.0.21\\litedb.5.0.21.nupkg.sha512",
+    "C:\\Users\\micha\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\micha\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}

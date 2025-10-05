@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NBP_Currency_Rates_Aggregator.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NBP_Currency_Rates_Aggregator.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\micha\\source\\repos\\NBP_Currency_Rates_Aggregator\\NBP_Currency_Rates_Aggregator\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NBP_Currency_Rates_Aggregator.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NBP_Currency_Rates_Aggregator.props",
+      "PackagePath": "build\\NBP_Currency_Rates_Aggregator.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NBP_Currency_Rates_Aggregator.props",
+      "PackagePath": "buildMultiTargeting\\NBP_Currency_Rates_Aggregator.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NBP_Currency_Rates_Aggregator.props",
+      "PackagePath": "buildTransitive\\NBP_Currency_Rates_Aggregator.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

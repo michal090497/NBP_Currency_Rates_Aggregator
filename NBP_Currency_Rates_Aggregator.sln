@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NBP_Currency_Rates_Aggregator", "NBP_Currency_Rates_Aggregator\NBP_Currency_Rates_Aggregator.csproj", "{0DA57B91-830E-408F-A0F1-D785D623B554}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DA57B91-830E-408F-A0F1-D785D623B554}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DA57B91-830E-408F-A0F1-D785D623B554}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DA57B91-830E-408F-A0F1-D785D623B554}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DA57B91-830E-408F-A0F1-D785D623B554}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E278D0F9-8D10-45FE-9A2D-D8A5C5D031D9}
+	EndGlobalSection
+EndGlobal
